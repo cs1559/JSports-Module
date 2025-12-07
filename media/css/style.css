@@ -1,4 +1,10 @@
+@charset "UTF-8";
+
 .mod_jsports_heading h3 {
 	color: red !important;
 	text-align: center;
 } 
+
+.mod_jsports_container {
+	padding: 30px;
+}

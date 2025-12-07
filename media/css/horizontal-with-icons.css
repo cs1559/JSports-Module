@@ -1,8 +1,7 @@
-@import "style.css";
+@charset "UTF-8";
+@import url("style.css");
 
 .stats-heading {
-	padding-top: 25px;
-	padding-bottom: 10px;
 	text-align: center;
 }
 
@@ -65,13 +64,17 @@
   background: #DEDAD9;
 }
 
+.dark.mod_jsports_container {
+	background:  #6b7280;
+}
+
 .stat-card i {
   font-size: 2.4rem;
   opacity: 0.9;
 }
 
 .number {
-  font-size: 30px;	
+  font-size: 40px;	
   font-weight: 700;
 }
 

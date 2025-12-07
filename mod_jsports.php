@@ -17,10 +17,9 @@ $wa->registerAndUseStyle(
     'modules/mod_jsports/media/css/style.css'
     );
 
-// require_once __DIR__ . '/helper.php';
+$moduleId = $module->id;
 
-// Get data from helper
-// $greeting = ModHelloWorldHelper::getGreeting($params);
+// require_once __DIR__ . '/helper.php';
 
 $programid = $params->get('programid', 0);
 $program = ProgramsService::getItem($programid);
