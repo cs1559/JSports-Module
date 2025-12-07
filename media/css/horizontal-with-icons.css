@@ -1,0 +1,91 @@
+@import "style.css";
+
+.stats-heading {
+	padding-top: 25px;
+	padding-bottom: 10px;
+	text-align: center;
+}
+
+.stats-strip {
+  display: flex;
+/*  color: #fff; */
+  font-family: "Roboto", sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.stat-card {
+  flex: 1;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.stat-card.red {
+  background: #F51907;
+}
+
+.stat-card.blue {
+  background: #30376b;
+}
+
+.light.stats-heading {
+	color: #000;
+}
+.dark.stats-heading {
+	color: #fff;
+}
+.light-stats-strip {
+  color: #fff;
+}
+
+.dark-stats-strip {
+  color: #000;
+}
+
+
+.light.stat-card.light-card {
+  background: #F51907;
+}
+
+.light.stat-card.light-alt-card {
+  background: #30376b;
+}
+
+.dark.stat-card.dark-card {
+  background: #F3F2F1;
+}
+
+.dark.stat-card.dark-alt-card {
+  background: #DEDAD9;
+}
+
+.stat-card i {
+  font-size: 2.4rem;
+  opacity: 0.9;
+}
+
+.number {
+  font-size: 30px;	
+  font-weight: 700;
+}
+
+.label {
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+/* mobile responsiveness */
+@media (max-width: 700px) {
+  .stats-strip {
+    flex-direction: column;
+  }
+}
+

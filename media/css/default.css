@@ -1,0 +1,62 @@
+@import "style.css";
+
+.league-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: baseline;
+  padding: 2rem 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.league-stats__item {
+  min-width: 130px;
+  text-align: center;
+}
+
+.league-stats__number {
+  /* font-size: clamp(2.2rem, 4vw, 3rem); */
+  font-size: 80px;
+  font-weight: 700;
+  letter-spacing: 0.03em; 
+}
+
+.league-stats__label {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Sporty SWIBL accent line (your red -> your blue) */
+/*
+.league-stats::before {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(90deg, #F51907, #30376b);
+  border-radius: 999px;
+}
+*/
+
+/* Light mode styling */
+.light .league-stats__number {
+  color: #111827; /* dark gray / modern neutral */
+}
+
+.light .league-stats__label {
+  color: #6b7280; /* cool gray */
+}
+
+/* Optional: Dark mode styling */
+.dark .league-stats__number {
+  color: #f9fafb;
+}
+
+.dark .league-stats__label {
+  color: #9ca3af;
+}

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade" version="4.0">
+    <name>MOD_JSPORTS</name>
+    <version>1.0.0</version>
+    <creationDate>2025-12-03</creationDate>
+    <author>Chris Strieter</author>
+    <authorEmail>chris@swibl.org</authorEmail>
+    <authorUrl>https://swibl.org</authorUrl>
+    <license>GPL-2.0-or-later</license>
+    <description>MOD_JSPORTS_INSTALL_DESC</description>
+    
+    <!-- The main module files -->
+    <files>
+        <!-- The 'module' attribute links this manifest to mod_helloworld.php -->
+        <filename module="mod_jsports">mod_jsports.php</filename>
+        <filename>helper.php</filename>
+        <filename>script.php</filename>
+        <folder>tmpl</folder>
+        <folder>media</folder>
+        <folder>language</folder>
+    </files>
+
+    <!-- Language files -->
+    <languages>
+        <language tag="en-GB">language/en-GB/en-GB.mod_jsports.ini</language>
+        <language tag="en-GB">language/en-GB/en-GB.mod_jsports.sys.ini</language>
+    </languages>
+
+    <!-- Module parameters -->
+    <config>
+        <fields name="params">
+        
+            <fieldset name="basic" label="JFIELD_BASIC_LABEL">
+
+		        <field name="programid"
+				    type="sql"
+				    label="MOD_JSPORTS_PROGRAM"
+				    description="MOD_JSPORTS_PROGRAM_DESC"		    
+	    			query="SELECT id, name FROM #__jsports_programs where published = 1 and registrationonly = 0 order by id desc"
+					key_field="id"
+					value_field="name" 
+					header="-Select Program-"
+				/>
+            
+               <field name="layout"
+                    type="list"
+                    description="MOD_JSPORTS_LAYOUT_DESC"
+                    label="MOD_JSPORTS_LAYOUT"
+                    default="default"
+                >
+                    <option value="default">Default</option>
+                    <option value="horizontal-with-icons">MOD_SPORTS_HORIZONTAL_WITH_ICON</option>
+ 
+                 </field>
+                 
+                 <field name="styling" type="radio" class="btn-group" default="light" label="Style">
+						<option value="light">Light</option>
+						<option value="dark">Dark</option>
+				</field>
+				   
+               <field name="hideheading" type="radio" class="btn-group" default="0" label="Hide heading">
+						<option value="0">Show</option>
+						<option value="1">Hide</option>
+				</field>  
+               <field name="customheading" type="radio" class="btn-group" default="0" label="User Custom Heading">
+						<option value="0">No</option>
+						<option value="1">Yes</option>
+				</field>
+				<field name="heading" type="text" size="60" label="Heading" description="The default is the program name"> </field>
+
+            </fieldset>
+        </fields>
+    </config>
+
+    <!-- Optional PHP install/update/uninstall script -->
+    <scriptfile>script.php</scriptfile>
+</extension>
