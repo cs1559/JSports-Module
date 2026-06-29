@@ -36,8 +36,8 @@ defined('_JEXEC') or die;
 
   <div class="<?php echo $styling; ?> stat-card <?php echo $styling; ?>-alt-card">
     <i class="fa-solid fa-calendar-days"></i>
-    <div class="number"><?php echo $gamesscheduled; ?></div>
-    <div class="label">Games Scheduled</div>
+    <div class="number"><?php echo $totalgames; ?></div>
+    <div class="label">Total Games</div>
   </div>
   
 </section>

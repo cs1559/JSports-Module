@@ -28,8 +28,8 @@ defined('_JEXEC') or die;
   </div>
 
   <div class="league-stats__item">
-    <div class="<?php echo $styling; ?> league-stats__number"><?php echo $gamesscheduled; ?></div>
-    <div class="<?php echo $styling; ?> league-stats__label">Games Scheduled</div>
+    <div class="<?php echo $styling; ?> league-stats__number"><?php echo $totalgames; ?></div>
+    <div class="<?php echo $styling; ?> league-stats__label">Total Games</div>
   </div>
 
 </section>
